@@ -1,5 +1,3 @@
-
-
 Se ha modificado en el docker compose, el nombre del contenedor a practica-gtavi-php
 
 En el footer se ha añadido el nombre mio
