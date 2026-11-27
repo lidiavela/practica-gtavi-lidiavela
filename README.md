@@ -36,9 +36,11 @@ Al sacar el código de las estrellas a una función tuve varios fallos:
 - De sintaxis, me deje un punto y coma y puse una llave de más al cerrar un elsif.
 - Me pintaba una única estrella al principio.
 - Al intentar arreglarlo llamando a la función desde el HTML con generarEstrellasDificultad ($dificultad), no devolvía nada o me daba error.
+
 Lo detecté probando la página en el navegador:
 - Solo salía una estrella porque dentro de los if de la función seguía usando $mision['dificultad'] en vez de $dificultad.
 - Al llamar la función en el HTML con $dificultad (pensando que tenía que llamarse igual que el parámetros), fallaba porque en ese archivo esa variable no existía, allí los datos estaban dentro del bucle foreach, en el array $mision.
+
 Lo solucione de la siguiente forma:
 - Dentro de la función cambié $mision['dificultad'] por $dificultad, que es el parámetro que recibe dentro.
 - Corregí la sintaxis, quité la llave sobreante, puse el punto y coma que faltaba y separé la varuable que cuenta las estrellas ($cantidad) de la que guarda el texto ($estrellas).
